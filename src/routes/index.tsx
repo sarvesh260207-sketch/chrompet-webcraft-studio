@@ -3,34 +3,77 @@ import contactPage from "@/assets/work-contact-page.jpg.asset.json";
 import customCakes from "@/assets/work-custom-cakes.jpg.asset.json";
 import bakeryHero from "@/assets/work-bakery-hero.jpg.asset.json";
 import shopCards from "@/assets/work-shop-cards.jpg.asset.json";
+import cloudbucksHome from "@/assets/projects/cloudbucks-home.jpg.asset.json";
+import cloudbucksFries from "@/assets/projects/cloudbucks-story-fries.jpg.asset.json";
+import cloudbucksBurger from "@/assets/projects/cloudbucks-story-burger.jpg.asset.json";
+import cloudbucksMenu from "@/assets/projects/cloudbucks-menu.jpg.asset.json";
+import cloudbucksLocation from "@/assets/projects/cloudbucks-location.jpg.asset.json";
+import yummyCakeShop from "@/assets/projects/yummy-cake-shop.jpg.asset.json";
+import preethiClinicHome from "@/assets/projects/preethi-clinic-home.jpg.asset.json";
+import preethiClinicSpecialists from "@/assets/projects/preethi-clinic-specialists.jpg.asset.json";
 
 const PHONE_DISPLAY = "6380394239";
 const WHATSAPP_URL = "https://wa.me/916380394239";
 
-const WORK = [
+const CLOUDBUCKS_GALLERY = [
+  {
+    src: cloudbucksFries.url,
+    alt: "Cloudbucks Cafe food-story page featuring freshly made fries",
+    label: "Food-story homepage",
+  },
+  {
+    src: cloudbucksBurger.url,
+    alt: "Cloudbucks Cafe featured burger page",
+    label: "Featured dishes",
+  },
+  {
+    src: cloudbucksMenu.url,
+    alt: "Cloudbucks Cafe menu with product categories and prices",
+    label: "Browse the menu",
+  },
+  {
+    src: cloudbucksLocation.url,
+    alt: "Cloudbucks Cafe location page with map and visit details",
+    label: "Find the cafe",
+  },
+];
+
+const BAKERY_WORK = [
+  {
+    src: yummyCakeShop.url,
+    alt: "Yummy Cake Shop catalogue with cake photos, prices, and add-to-cart buttons",
+    title: "Yummy Cake Shop",
+    tag: "Cakes · Online catalogue",
+    description:
+      "A cheerful cake catalogue with clear prices and quick add-to-cart ordering for Chromepet customers.",
+  },
   {
     src: bakeryHero.url,
     alt: "Bakery website homepage built for S.V. Sweets & Bakers",
     title: "S.V. Sweets & Bakers",
     tag: "Bakery · Homepage",
+    description: "A polished online home for a local bakery and its signature bakes.",
   },
   {
     src: customCakes.url,
     alt: "Custom cake ordering section with step-by-step ordering",
     title: "Custom cake ordering",
     tag: "Bakery · Ordering flow",
+    description: "A guided enquiry flow for customers planning a celebration cake.",
   },
   {
     src: shopCards.url,
     alt: "Online shop product cards with prices and add-to-cart",
     title: "Online shop & catalogue",
     tag: "Shop · Product cards",
+    description: "Product cards make prices and options easy to browse at a glance.",
   },
   {
     src: contactPage.url,
     alt: "Contact page with Google map, opening hours and WhatsApp button",
     title: "The Cake Point · Contact",
     tag: "Bakery · Contact & map",
+    description: "A clear contact page with map, opening hours, and WhatsApp messaging.",
   },
 ];
 
@@ -53,45 +96,33 @@ const SERVICES = [
   },
 ];
 
-const PRICING = [
+export const PRICING = [
   {
     name: "Starter",
-    price: "₹5,000 – ₹7,000",
-    line: "A simple static website with your full catalogue.",
+    price: "₹12,000 – ₹15,000",
+    line: "A custom-designed catalogue site to give your business a polished start.",
     features: [
-      "Simple static website with a product / service catalogue",
-      "Mobile-friendly, fast-loading pages",
-      "WhatsApp call-to-action on every page",
-      "Contact page with map & timings",
-      "Basic Google search setup",
+      "Free domain registration",
+      "Custom-designed catalogue website",
+      "Tailored homepage hero section",
+      "Product or service catalogue pages",
+      "WhatsApp enquiries and contact details",
+      "Mobile-friendly layout and Google search setup",
     ],
     featured: false,
-  },
-  {
-    name: "Business",
-    price: "₹7,000 – ₹9,000",
-    line: "Minimal order bookings, rich graphics and a bigger catalogue.",
-    features: [
-      "Everything in Starter",
-      "Minimal order bookings built in",
-      "Richer graphics and shop-style visuals",
-      "Payments collection added",
-      "Larger catalogue with item showcase pages",
-    ],
-    featured: true,
   },
   {
     name: "Premium",
-    price: "₹10,000 – ₹15,000",
-    line: "The complete package — full online ordering and payments.",
+    price: "₹45,000 – ₹60,000",
+    line: "A complete ordering experience with live visibility and rich brand storytelling.",
     features: [
       "Everything in Business",
-      "Full online order booking",
-      "Online payments end to end",
-      "Delivery / pickup slots",
-      "Ongoing support on WhatsApp",
+      "Custom online ordering and delivery flow",
+      "Real-time order status tracking",
+      "Real-time analytics dashboard",
+      "Homepage hero video",
     ],
-    featured: false,
+    featured: true,
   },
 ];
 
@@ -309,30 +340,130 @@ function Work() {
   return (
     <section id="work" className="border-y border-border bg-navy-tint/60">
       <div className="mx-auto max-w-6xl px-5 py-20 md:py-28">
-        <div className="flex flex-wrap items-end justify-between gap-6">
+        <SectionHeading
+          eyebrow="Our previous work"
+          title="Real websites, made for growing local businesses"
+          lead="Browse projects for cafes and bakeries, then see how we bring the same care to local clinics."
+        />
+
+        <div className="mt-14 border-t border-border pt-12">
           <SectionHeading
-            eyebrow="Our previous work"
-            title="Real websites, already serving customers"
-            lead="A glimpse of a complete bakery website we designed — homepage, catalogue, ordering and contact."
+            eyebrow="Cakes, bakeries & cafes"
+            title="Food businesses, ready to be found"
+            lead="Showcase your menu, signature products, and the details customers need before they visit or order."
           />
+
+          <article className="card-frame mt-8 grid overflow-hidden md:grid-cols-[1.35fr_0.85fr]">
+            <div className="border-b border-border bg-background md:border-b-0 md:border-r">
+              <img
+                src={cloudbucksHome.url}
+                alt="Cloudbucks Cafe homepage with its storefront, menu links, and featured details"
+                className="block h-auto w-full"
+              />
+            </div>
+            <div className="flex flex-col justify-center p-6 md:p-8">
+              <p className="eyebrow text-navy">Featured cafe project</p>
+              <h3 className="mt-3 font-display text-3xl tracking-tight md:text-4xl">
+                Cloudbucks Cafe
+              </h3>
+              <p className="mt-4 leading-relaxed text-muted-foreground">
+                A bold digital storefront for Cloudbucks Cafe in Chitlapakkam, bringing its food,
+                full menu, and visit details together in one place.
+              </p>
+              <p className="mt-5 border-t border-border pt-4 text-sm font-medium text-navy">
+                124 menu items <span className="px-2 text-muted-foreground">·</span> 22 categories
+                <span className="px-2 text-muted-foreground">·</span> 4.9 Google rating
+              </p>
+            </div>
+          </article>
+
+          <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {CLOUDBUCKS_GALLERY.map((image) => (
+              <figure key={image.label} className="group min-w-0">
+                <div className="overflow-hidden border border-border bg-background">
+                  <img
+                    src={image.src}
+                    alt={image.alt}
+                    loading="lazy"
+                    className="aspect-[21/10] w-full object-cover transition-transform group-hover:scale-[1.02]"
+                  />
+                </div>
+                <figcaption className="mt-2 px-1 text-sm font-medium text-muted-foreground">
+                  {image.label}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+
+          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {BAKERY_WORK.map((project) => (
+              <figure key={project.title} className="group min-w-0">
+                <div className="overflow-hidden border border-border bg-background">
+                  <img
+                    src={project.src}
+                    alt={project.alt}
+                    loading="lazy"
+                    className="aspect-[21/10] w-full object-cover transition-transform group-hover:scale-[1.02]"
+                  />
+                </div>
+                <figcaption className="mt-3 px-1">
+                  <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
+                    <span className="font-display text-xl tracking-tight">{project.title}</span>
+                    <span className="eyebrow text-muted-foreground">{project.tag}</span>
+                  </div>
+                  <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
+                    {project.description}
+                  </p>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
         </div>
-        <div className="mt-12 grid gap-6 md:grid-cols-2">
-          {WORK.map((w) => (
-            <figure key={w.title} className="group">
-              <div className="card-frame overflow-hidden p-2 transition-shadow group-hover:shadow-lg">
+
+        <div className="mt-14 border-t border-border pt-12">
+          <SectionHeading
+            eyebrow="Doctors & private clinics"
+            title="Care information, clear and easy to reach"
+            lead="Clinic websites can make services, specialist profiles, appointments, and directions easier to find."
+          />
+
+          <div className="mt-8 grid items-start gap-6 lg:grid-cols-[1.1fr_0.9fr]">
+            <article className="card-frame overflow-hidden">
+              <img
+                src={preethiClinicHome.url}
+                alt="Preethi Ortho and Diabetes Care clinic website homepage"
+                loading="lazy"
+                className="block h-auto w-full"
+              />
+              <div className="p-6">
+                <p className="eyebrow text-navy">Private clinic · Chromepet</p>
+                <h3 className="mt-2 font-display text-2xl tracking-tight">
+                  Preethi Ortho & Diabetes Care
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                  A welcoming clinic website for orthopaedic and diabetes care, with specialist
+                  profiles, appointment booking, and clear directions around Chromepet.
+                </p>
+              </div>
+            </article>
+
+            <figure className="group min-w-0">
+              <div className="overflow-hidden border border-border bg-background">
                 <img
-                  src={w.src}
-                  alt={w.alt}
+                  src={preethiClinicSpecialists.url}
+                  alt="Preethi clinic specialists page with doctor profiles and booking links"
                   loading="lazy"
-                  className="w-full rounded-xl border border-border object-cover"
+                  className="aspect-[21/10] w-full object-cover transition-transform group-hover:scale-[1.02]"
                 />
               </div>
-              <figcaption className="mt-3 flex items-baseline justify-between px-1">
-                <span className="font-display text-xl tracking-tight">{w.title}</span>
-                <span className="eyebrow text-muted-foreground">{w.tag}</span>
+              <figcaption className="mt-3 px-1">
+                <span className="font-display text-xl tracking-tight">Meet your specialists</span>
+                <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
+                  Doctor profiles and direct appointment options help patients find the right care.
+                </p>
               </figcaption>
             </figure>
-          ))}
+          </div>
         </div>
       </div>
     </section>
@@ -347,7 +478,7 @@ function Pricing() {
         title="Pick your stage — upgrade whenever you're ready"
         lead="Start small and grow into more features. No hidden costs, and every package is built under budget for local businesses."
       />
-      <div className="mt-12 grid gap-6 lg:grid-cols-3">
+      <div className="mt-12 grid gap-6 md:grid-cols-2">
         {PRICING.map((tier) => (
           <article
             key={tier.name}
