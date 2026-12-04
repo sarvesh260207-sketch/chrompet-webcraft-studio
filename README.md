@@ -1,26 +1,74 @@
-# Chrompet Webcraft Studio
+<div align="center">
 
-Build me a simple fully white with touch of black and bavy blue website catalogue for our website creation business. I will upload our previous work. We are freelancers we do it profesionaly under budget for growing city centre bakeries cake shops dentals and potential business. Dm this number for conatct 6380394239 . We are located in chrompet .crop and use he images
+# Web Studio Chromepet
+### Digital storefronts for growing local businesses.
 
-This project was built with [Lovable](https://lovable.dev).
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=111)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-powered-646CFF?logo=vite&logoColor=white)
+![Responsive](https://img.shields.io/badge/Design-mobile%20first-0A7B83)
 
-**Live app**: https://chrompet-webcraft-studio.lovable.app
+**A portfolio and service website focused on professional, mobile-friendly websites for local businesses in and around Chromepet, Chennai.**
 
-## Build with Lovable
+</div>
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/00d0c600-6325-487f-bc16-d8ee273047ff).
+---
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+## 🏪 Who it serves
 
-## Development
+The studio focuses on helping local businesses establish a stronger digital presence, including:
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+- Bakeries and cake shops
+- Cafés and food businesses
+- Clinics and service providers
+- Independent shops and emerging brands
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+## ✨ Services presented
+
+- Business websites and landing pages
+- Product catalogues with photos and pricing
+- Online ordering and enquiry experiences
+- Appointment and booking enquiry pages
+- WhatsApp-connected customer contact flows
+- Mobile-first layouts and search-friendly page structure
+
+## 🖼️ Portfolio concepts
+
+The website showcases sample work and concepts such as:
+
+- Yummy Cake Shop — cake catalogue and ordering experience
+- S.V. Sweets & Bakers — bakery homepage concept
+- Custom cake enquiry flow
+- Cloudbucks Café — menu, featured items and location pages
+- Clinic website concept with specialist information
+
+## 📍 Contact
+
+Based in **Chromepet, Chennai**.
+
+- WhatsApp: [6380394239](https://wa.me/916380394239)
+
+## 🛠️ Built with
+
+- React + TypeScript
+- TanStack Start and Router
+- Vite
+- Tailwind CSS
+- Reusable UI components and responsive layouts
+
+## 💻 Run locally
+
+```bash
+git clone https://github.com/sarvesh260207-sketch/chrompet-webcraft-studio.git
+cd chrompet-webcraft-studio
+npm install
 npm run dev
 ```
+
+---
+
+<div align="center">
+
+**Thoughtful websites. Clear experiences. Better first impressions.**
+
+</div>
